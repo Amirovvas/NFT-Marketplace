@@ -159,7 +159,7 @@
           display: block;
           img {
             width: 100%;
-            max-width: 300px;
+            max-width: 500px;
           }
           .hero-img-text {
             display: flex;
@@ -187,13 +187,13 @@
         .card {
           img {
             width: 100%;
-            max-width: 220px;
+            max-width: 900px;
           }
           .card-bottom {
             img,
             .plus {
               width: 100%;
-              max-width: 60px;
+              max-width: 86px;
               h4 {
                 font-size: clamp(0.625rem, 0.496rem + 0.59vw, 0.938rem);
               }
@@ -204,7 +204,6 @@
               align-items: center;
               justify-content: center;
               text-align: center;
-             
             }
           }
         }
@@ -228,16 +227,15 @@
       }
     }
   }
-  #browse{
-    .browse{
-        .cards-main{
-            .card{
-                width: 100%;
-                max-width: 210px;
-            }
+  #browse {
+    .browse {
+      .cards-main {
+        .card {
+          width: 100%;
+          max-width: 220px;
         }
+      }
     }
-
   }
 }
 
