@@ -1,0 +1,244 @@
+@media (max-width: 1200px) {
+  #hero {
+    .hero {
+      .hero-text {
+        h1 {
+          font-size: clamp(2.188rem, 1.801rem + 1.76vw, 3.125rem);
+        }
+      }
+    }
+  }
+  #trending {
+    .trending {
+      .cards {
+        .card {
+          img {
+            width: 100%;
+            max-width: 270px;
+          }
+          .card-bottom {
+            img,
+            .plus {
+              width: 100%;
+              max-width: 70px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 1024px) {
+  #header {
+    .header {
+      nav {
+        display: none;
+      }
+      .menu-burger {
+        display: block;
+        color: white;
+      }
+    }
+  }
+  #hero {
+    .hero {
+      .hero-text {
+        width: 100%;
+        max-width: 360px;
+      }
+    }
+  }
+  #trending {
+    .trending {
+      .card:last-child {
+        display: none;
+      }
+      .cards {
+        .card {
+          img {
+            width: 100%;
+            max-width: 400px;
+          }
+          .card-bottom {
+            img,
+            .plus {
+              width: 100%;
+              max-width: 90px;
+            }
+            .plus-adapt {
+              display: block;
+            }
+            .plus-before {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  #creators {
+    .creators {
+      .blocks {
+        .block {
+          max-width: 330px;
+          width: 100%;
+          flex-direction: row;
+          img {
+            width: 100%;
+            max-width: 100px;
+          }
+          .index {
+            top: 20px;
+            left: 20px;
+          }
+        }
+        .block:nth-child(7),
+        .block:nth-child(8),
+        .block:nth-child(9),
+        .block:nth-child(10),
+        .block:nth-child(11),
+        .block:nth-child(12) {
+          display: none;
+        }
+      }
+    }
+  }
+  #browse {
+    .browse {
+      .cards-main {
+        .card {
+          width: 100%;
+          max-width: 150px;
+        }
+      }
+    }
+  }
+}
+@media (max-width: 768px) {
+  #trending {
+    .trending {
+      .cards {
+        .card {
+          img {
+            width: 100%;
+            max-width: 270px;
+          }
+          .card-bottom {
+            img,
+            .plus {
+              width: 100%;
+              max-width: 80px;
+            }
+          }
+        }
+      }
+    }
+  }
+  #creators {
+    .creators {
+      .btn-creat2 {
+        display: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  #hero {
+    .hero {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      .hero-img {
+        display: none;
+      }
+      .hero-text {
+        align-items: center;
+        .hero-img-adap {
+          display: block;
+          img {
+            width: 100%;
+            max-width: 300px;
+          }
+          .hero-img-text {
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 20px;
+            .hero-img-text2 {
+              display: flex;
+              align-items: start;
+              gap: 15px;
+            }
+          }
+        }
+      }
+    }
+  }
+  #trending {
+    .trending {
+      flex-direction: column;
+      align-items: center;
+      .card:nth-child(2) {
+        display: none;
+      }
+      .cards {
+        .card {
+          img {
+            width: 100%;
+            max-width: 220px;
+          }
+          .card-bottom {
+            img,
+            .plus {
+              width: 100%;
+              max-width: 60px;
+              h4 {
+                font-size: 15px;
+              }
+            }
+          }
+          .card-profile {
+            .card-profile-bottom {
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+  }
+  #creators {
+    .creators {
+      align-items: center;
+      .blocks {
+        align-items: center;
+        justify-content: center;
+      }
+      .creators-top {
+        .btn-creat {
+          display: none;
+        }
+      }
+      .btn-creat2 {
+        display: block;
+      }
+    }
+  }
+  #browse{
+    .browse{
+        .cards-main{
+            .card{
+                width: 100%;
+                max-width: 220px;
+            }
+        }
+    }
+
+  }
+}
+
+@media (max-width: 475px) {
+}
