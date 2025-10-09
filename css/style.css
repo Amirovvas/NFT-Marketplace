@@ -102,6 +102,7 @@ button {
   .hero {
     display: flex;
     justify-content: space-between;
+    align-items: start;
     gap: 20px;
     .hero-text {
       display: flex;
@@ -122,6 +123,8 @@ button {
       }
     }
     .hero-img {
+      background: #3b3b3b;
+      border-radius: 15px 15px 20px 20px;
       img {
         width: 100%;
         max-width: 500px;
@@ -132,9 +135,7 @@ button {
         align-items: start;
         justify-self: start;
         gap: 15px;
-        border-radius: 0 0 20px 20px;
-        padding: 13px 18px;
-        background: #3b3b3b;
+        padding: 13px;
         width: 100%;
         .hero-img-text2 {
           display: flex;
@@ -142,7 +143,6 @@ button {
         }
       }
     }
-  
   }
 }
 
@@ -299,7 +299,7 @@ button {
       gap: 20px;
       .card {
         width: 100%;
-        max-width: 200px;
+        max-width: 210px;
         border-radius: 30px 30px 15px 15px;
         background: #3b3b3b;
         img {
@@ -328,9 +328,15 @@ button {
       display: flex;
       justify-content: space-between;
       width: 100%;
-
-      align-items: center;
+      align-items: start;
       gap: 20px;
+      .dis-btn {
+        background: none;
+        color: white;
+        span {
+          color: #a259ff;
+        }
+      }
       .Discover-top-text {
         display: flex;
         flex-direction: column;
@@ -349,12 +355,11 @@ button {
           display: flex;
           flex-direction: column;
           align-items: start;
-          gap: 25px;
+          gap: 10px;
           padding: 25px;
           span {
             color: #858584;
           }
-
           .card-text-bottom {
             display: flex;
             flex-direction: column;
@@ -369,12 +374,12 @@ button {
               display: flex;
               justify-content: space-between;
               align-items: start;
-              gap: 20px;
+              gap: 25px;
               .price {
                 display: flex;
                 flex-direction: column;
-                align-items: center;
-                gap: 20px;
+                align-items: start;
+                gap: 10px;
               }
             }
           }
@@ -422,6 +427,139 @@ button {
         padding: 9px 16px;
         border-radius: 15px;
       }
+    }
+  }
+}
+#works {
+  padding-block: 40px;
+  .works {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    .works-top {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .works-cards {
+      display: flex;
+      gap: 25px;
+      .works-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background: #3b3b3b;
+        padding: 15px;
+        border-radius: 15px;
+      }
+    }
+  }
+}
+#cosmanout {
+  padding-block: 50px;
+  padding: 20px;
+  .cosmanout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    background: #3b3b3b;
+    padding: 40px;
+    border-radius: 15px;
+    .cosmanout-text {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      gap: 20px;
+      .email {
+        display: flex;
+        align-items: center;
+        background: white;
+        border-radius: 40px;
+        /* overflow: hidden; */
+        width: 400px;
+        input {
+          flex: 1;
+          border: none;
+          outline: none;
+          padding: 15px 20px;
+          font-size: 16px;
+          border-radius: 20px 0 0 20px;
+        }
+        button {
+          background: #9b5cff;
+          border: none;
+          padding: 15px 30px;
+          border-radius: 20px 20px;
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}
+#footer {
+  padding-block: 50px;
+  background: #3b3b3b;
+  .footer {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 20px;
+      img {
+        width: 100%;
+        max-width: 230px;
+      }
+      gap: 20px;
+      .marketplace {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+      
+      }  
+    
+      .gmail {
+        display: flex;
+        align-items: center;
+        background: white;
+        border-radius: 40px;
+        /* overflow: hidden; */
+        width: 400px;
+        input {
+          flex: 1;
+          border: none;
+          outline: none;
+          padding: 15px 20px;
+          font-size: 16px;
+          border-radius: 40px 0 0 40px;
+        }
+        button {
+          background: #9b5cff; /* фиолетовый цвет */
+          color: white;
+          border: none;
+          padding: 15px 30px;
+          font-size: 16px;
+          font-weight: 600;
+          border-radius: 40px 40px;
+          cursor: pointer;
+        }
+      }
+    }
+    .line {
+      background: #858584;
+      width: 100%;
+      height: 2px;
+    }
+    p,
+    span {
+      color: #cccccc;
     }
   }
 }

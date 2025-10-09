@@ -29,12 +29,58 @@
   }
   #Discover {
     .Discover {
+      .dis-btn2 {
+        display: none;
+      }
       .Discover-cards {
         .card {
           img {
             width: 100%;
             max-width: 300px;
           }
+        }
+      }
+    }
+  }
+  #browse {
+    .browse {
+      .cards-main {
+        .card {
+          width: 100%;
+          max-width: 200px;
+          .card-bottom {
+          }
+        }
+      }
+    }
+  }
+  #mashroom {
+    .mashroom {
+      .mash-btn2 {
+        display: none;
+      }
+    }
+  }
+  .works {
+    .works-cards {
+      .works-card {
+        width: 100%;
+        max-width: 270px;
+      }
+    }
+  }
+  #cosmanout {
+    .cosmanout {
+      img {
+        width: 100%;
+        max-width: 350px;
+      }
+      .cosmanout-text {
+        .cosm-btn {
+          display: none;
+        }
+        .email-inp2 {
+          display: none;
         }
       }
     }
@@ -134,6 +180,64 @@
       }
     }
   }
+  #Discover {
+    .Discover {
+      .Discover-cards {
+        .card:last-child {
+          display: none;
+        }
+      }
+    }
+  }
+  .works {
+    .works-cards {
+      .works-card {
+        img {
+          width: 100%;
+          max-width: 200px;
+        }
+      }
+    }
+  }
+  #cosmanout {
+    .cosmanout {
+      padding: 15px;
+      img {
+        width: 100%;
+        max-width: 300px;
+      }
+      .cosmanout-text {
+        width: 100%;
+        max-width: 300px;
+        h2 {
+          font-size: clamp(1.25rem, 0.864rem + 1.76vw, 2.188rem);
+        }
+        .email {
+          .email-inp {
+            display: none;
+          }
+          .btn-icon {
+            button {
+              display: none;
+            }
+          }
+        }
+        .cosm-btn {
+          display: block;
+          width: 100%;
+          padding: 13px;
+        }
+        .email-inp2 {
+          width: 100%;
+          max-width: 353px;
+          height: 50px;
+          border-radius: 10px;
+          padding: 10px;
+          display: block;
+        }
+      }
+    }
+  }
 }
 @media (max-width: 768px) {
   #trending {
@@ -162,6 +266,36 @@
       }
     }
   }
+  #cosmanout {
+    .cosmanout {
+      img {
+        width: 100%;
+        max-width: 200px;
+      }
+      .cosmanout-text {
+
+      }
+    }
+  }
+  #footer {
+    .footer {
+      .footer-top {
+        .marketplace {
+          .gmail {
+            width: 350px;
+            input {
+             width: 100%;
+             max-width: 200px;  
+             padding: 15px 17px;
+            }
+            button {
+            padding: 15px 30px; 
+            }
+          }
+        }
+      }
+    }
+  }
 }
 
 @media (max-width: 640px) {
@@ -180,6 +314,9 @@
         }
         .hero-img-adap {
           display: block;
+          background: #3b3b3b;
+          border-radius: 15px 15px 20px 20px;
+
           img {
             width: 100%;
             max-width: 500px;
@@ -189,6 +326,7 @@
             flex-direction: column;
             align-items: start;
             gap: 10px;
+            padding: 13px;
             .hero-img-text2 {
               display: flex;
               align-items: start;
@@ -260,26 +398,88 @@
       }
     }
   }
+  h2 {
+    font-style: 24px;
+  }
+  #mashroom {
+    .mashroom {
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      img {
+        width: 100%;
+        max-width: 340px;
+      }
+      .mashroom-text {
+        button {
+          display: none;
+        }
+      }
+      .mash-btn2 {
+        display: block;
+        width: 70%;
+      }
+    }
+  }
   #Discover {
     .Discover {
-      .Discover-cards {
-        .card:last-child {
+      align-items: center;
+      .dis-btn2 {
+        display: block;
+        width: 60%;
+      }
+      .Discover-top {
+        .dis-btn {
           display: none;
+        }
+      }
+      .Discover-cards {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        .card:last-child {
+          display: block;
         }
       }
     }
   }
-h2{
-  font-style: 24px;
-}
-#mashroom{
-  .mashroom{
-   img{
-    width: 100%;
-    max-width: 160px;
-   }
+  #works {
+    .works {
+      .works-cards {
+        flex-direction: column;
+        align-items: center;
+        .works-card {
+          max-width: 330px;
+          width: 100%;
+          flex-direction: row;
+          img {
+            width: 100%;
+            max-width: 100px;
+          }
+        }
+      }
+    }
   }
-}
+  #cosmanout {
+    .cosmanout {
+      flex-direction: column;
+      .cosm-btn {
+        width: 100%;
+        max-width: 358px;
+      }
+    }
+  }
+
+  #footer {
+    .footer {
+      .footer-top {
+        flex-direction: column;
+      }
+    }
+  }
 }
 
 @media (max-width: 475px) {
