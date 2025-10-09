@@ -429,8 +429,6 @@
     font-style: 24px;
   }
   #mashroom {
-  height: 600px;
- 
     .mashroom {
       flex-direction: column;
       align-items: center;
