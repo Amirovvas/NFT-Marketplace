@@ -3,7 +3,7 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 2,
+            "activePatchIndex": 3,
             "patches": [
                 {
                     "date": 1760082464715,
@@ -16,6 +16,10 @@
                 {
                     "date": 1760083048670,
                     "content": "Index: \n===================================================================\n--- \n+++ \n@@ -513,9 +513,9 @@\n       <div class=\"container\">\r\n         <div class=\"footer\">\r\n           <div class=\"footer-top\">\r\n             <div class=\"marketplace\">\r\n-              <img  class=\"logo\" src=\"./img/logo.png\" alt=\"\" />\r\n+              <img  src=\"./img/logo.png\" alt=\"\" />\r\n               <p>NFT marketplace UI created with Anima for Figma.</p>\r\n               <p>Join our community</p>\r\n               <div class=\"icons-footer\">\r\n                 <span><ion-icon name=\"logo-discord\"></ion-icon></span>\r\n"
+                },
+                {
+                    "date": 1760113394381,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -537,9 +537,9 @@\n               <div class=\"gmail\">\r\n                 <input type=\"text\" placeholder=\"Enter your email here\" />\r\n                 <div>\r\n                   <button>\r\n-                    <span><ion-icon name=\"mail-outline\"></ion-icon></span\r\n+                \r\n                     >Subscribe\r\n                   </button>\r\n                 </div>\r\n               </div>\r\n"
                 }
             ],
             "date": 1760082464715,
