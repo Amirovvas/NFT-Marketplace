@@ -5,7 +5,7 @@
   text-decoration: none;
   border: none;
   font-family: Work Sans;
-  /* outline: 1px solid blue; */
+  outline: 1px solid blue;
 }
 .container {
   max-width: 1280px;
@@ -94,6 +94,13 @@ button {
       display: flex;
       gap: 25px;
     }
+    button,
+    span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
     .menu-burger {
       display: none;
     }
@@ -142,6 +149,7 @@ button {
         width: 100%;
         .hero-img-text2 {
           display: flex;
+          align-items: start;
           gap: 10px;
         }
       }
@@ -233,11 +241,16 @@ button {
       .btn-creat {
         display: flex;
         align-items: center;
+        justify-content: center;
         gap: 10px;
         background: none;
         border: 1px solid #a259ff;
         color: white;
         span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
           color: #a259ff;
         }
       }
@@ -333,12 +346,20 @@ button {
       width: 100%;
       align-items: start;
       gap: 20px;
-      .dis-btn {      
+      .dis-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
         padding: 8px 16px;
         background: none;
         color: white;
         border: 1px solid #a259ff;
         span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
           color: #a259ff;
         }
       }
@@ -351,6 +372,7 @@ button {
     }
     .Discover-cards {
       display: flex;
+      justify-content: space-between;
       gap: 25px;
 
       .card {
@@ -424,6 +446,10 @@ button {
         color: black;
         font-weight: 699;
         span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
           color: #a259ff;
         }
       }
@@ -498,11 +524,21 @@ button {
           border-radius: 20px 0 0 20px;
         }
         button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
           background: #9b5cff;
           border: none;
           padding: 15px 30px;
           border-radius: 20px 20px;
           cursor: pointer;
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+          }
         }
       }
     }
@@ -548,7 +584,11 @@ button {
           border-radius: 40px 0 0 40px;
         }
         button {
-          background: #9b5cff; /* фиолетовый цвет */
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          background: #9b5cff;
           color: white;
           border: none;
           padding: 15px 30px;
@@ -556,6 +596,12 @@ button {
           font-weight: 600;
           border-radius: 40px 40px;
           cursor: pointer;
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+          }
         }
       }
     }

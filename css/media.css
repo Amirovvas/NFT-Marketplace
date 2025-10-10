@@ -426,7 +426,7 @@
     }
   }
   h2 {
-    font-style: 24px;
+    font-style: clamp(1.25rem, 1.147rem + 0.47vw, 1.5rem);
   }
   #mashroom {
     .mashroom {
@@ -447,6 +447,16 @@
       .mash-btn2 {
         display: block;
         width: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+        }
       }
     }
   }
@@ -456,6 +466,16 @@
       .dis-btn2 {
         display: block;
         width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        span {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+        }
       }
       .Discover-top {
         .dis-btn {
@@ -487,15 +507,27 @@
             max-width: 100px;
           }
         }
-      }
+      }     
     }
   }
   #cosmanout {
     .cosmanout {
       flex-direction: column;
-      .cosm-btn {
-        width: 100%;
-        max-width: 358px;
+      .cosmanout-text {
+        .cosm-btn {
+          width: 100%;
+          max-width: 358px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+          }
+        }
       }
     }
   }
