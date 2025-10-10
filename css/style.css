@@ -6,7 +6,7 @@
   border: none;
   font-family: Work Sans;
   /* outline: 1px solid blue; */
-}
+} 
 .container {
   max-width: 1280px;
   width: 100%;
@@ -129,6 +129,7 @@ button {
         align-items: center;
         justify-content: center;
         gap: 10px;
+
       }
     }
     .date {
@@ -171,7 +172,6 @@ button {
     display: flex;
     flex-direction: column;
     align-items: start;
-
     gap: 25px;
     .cards {
       display: flex;
@@ -621,7 +621,7 @@ button {
     .line {
       background: #858584;
       width: 100%;
-      height: 2px;
+      height: 1px;
     }
     p {
       color: #cccccc;
