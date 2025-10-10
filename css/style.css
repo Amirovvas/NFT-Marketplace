@@ -6,7 +6,7 @@
   border: none;
   font-family: Work Sans;
   /* outline: 1px solid blue; */
-} 
+}
 .container {
   max-width: 1280px;
   width: 100%;
@@ -74,7 +74,7 @@ span {
 }
 button {
   background: rgba(162, 89, 255, 1);
-  padding: 9px 16px;
+  padding: 18px 30px;
   border-radius: 10px;
   font-size: clamp(0.625rem, 0.471rem + 0.71vw, 1rem);
   color: white;
@@ -93,6 +93,7 @@ button {
     gap: 20px;
     nav {
       display: flex;
+      align-items: center;
       gap: 25px;
     }
     button,
@@ -129,7 +130,6 @@ button {
         align-items: center;
         justify-content: center;
         gap: 10px;
-
       }
     }
     .date {
@@ -355,11 +355,10 @@ button {
       align-items: start;
       gap: 20px;
       .dis-btn {
-        display: flex;
+        display: flex;  
         align-items: center;
         justify-content: center;
         gap: 10px;
-        padding: 9px 20px;
         background: none;
         color: white;
         border: 1px solid #a259ff;
@@ -375,6 +374,8 @@ button {
         display: flex;
         flex-direction: column;
         align-items: start;
+       
+
         gap: 20px;
       }
     }
@@ -452,7 +453,6 @@ button {
         gap: 10px;
         background: white;
         color: black;
-        font-weight: 699;
         span {
           display: flex;
           align-items: center;
@@ -521,7 +521,6 @@ button {
         align-items: center;
         background: white;
         border-radius: 40px;
-        /* overflow: hidden; */
         width: 400px;
         input {
           flex: 1;
@@ -587,7 +586,6 @@ button {
         align-items: center;
         background: white;
         border-radius: 40px;
-        /* overflow: hidden; */
         width: 400px;
         input {
           flex: 1;
@@ -595,7 +593,7 @@ button {
           outline: none;
           padding: 15px 20px;
           font-size: 16px;
-          border-radius: 40px 0 0 40px;
+          border-radius: 25px 0 0 25px;
           font-size: clamp(0.625rem, 0.548rem + 0.35vw, 0.813rem);
         }
         button {
