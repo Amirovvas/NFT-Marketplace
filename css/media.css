@@ -254,14 +254,37 @@
           display: block;
           width: 100%;
           padding: 13px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 10px;
+          span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+          }
         }
         .email-inp2 {
           width: 100%;
           max-width: 353px;
-          height: 50px;
+          height: 46px;
           border-radius: 10px;
           padding: 10px;
           display: block;
+        }
+      }
+    }
+  }
+  #footer {
+    .footer {
+      .footer-top {
+        .gmail {
+          button {
+            span {
+              display: none;
+            }
+          }
         }
       }
     }
@@ -300,8 +323,6 @@
         width: 100%;
         max-width: 200px;
       }
-      .cosmanout-text {
-      }
     }
   }
   #footer {
@@ -316,7 +337,7 @@
               padding: 15px 17px;
             }
             button {
-              padding: 15px 30px;
+              padding: 15px 49px;
             }
           }
         }
