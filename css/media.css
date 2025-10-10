@@ -429,7 +429,7 @@
     font-style: clamp(1.25rem, 1.147rem + 0.47vw, 1.5rem);
   }
   #mashroom {
-    height: 400px;
+    height: 450px;
     .mashroom {
       flex-direction: column;
       align-items: center;
