@@ -348,6 +348,9 @@ button {
     flex-direction: column;
     align-items: start;
     gap: 10px;
+    .dis-btn2 {
+      display: none;
+    }
     .Discover-top {
       display: flex;
       justify-content: space-between;
@@ -399,6 +402,7 @@ button {
             display: flex;
             flex-direction: column;
             align-items: start;
+            width: 100%;
             gap: 20px;
             .card-text-bottom-img {
               display: flex;
@@ -408,8 +412,7 @@ button {
             .price-Bid {
               display: flex;
               justify-content: space-between;
-              align-items: start;
-              gap: 25px;
+              gap: 35px;
               .price {
                 display: flex;
                 flex-direction: column;
@@ -440,6 +443,9 @@ button {
     align-items: end;
     justify-content: space-between;
     height: 80vh;
+    .mash-btn2 {
+      display: none;
+    }
     .mashroom-text {
       display: flex;
       flex-direction: column;
@@ -522,6 +528,12 @@ button {
       flex-direction: column;
       align-items: start;
       gap: 20px;
+      .cosm-btn {
+        display: none;
+      }
+      .email-inp2 {
+        display: none;
+      }
       .email {
         display: flex;
         align-items: center;
@@ -578,7 +590,7 @@ button {
         display: flex;
         flex-direction: column;
         gap: 25px;
-        .icons-footer {
+         .icons-footer {
           display: flex;
           gap: 13px;
           span {

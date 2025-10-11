@@ -1,31 +1,4 @@
 @media (max-width: 1700px) {
-  #Discover {
-    .Discover {
-      .dis-btn2 {
-        display: none;
-      }
-    }
-  }
-  #mashroom {
-    .mashroom {
-      .mash-btn2 {
-        display: none;
-      }
-    }
-  }
-
-  #cosmanout {
-    .cosmanout {
-      .cosmanout-text {
-        .cosm-btn {
-          display: none;
-        }
-        .email-inp2 {
-          display: none;
-        }
-      }
-    }
-  }
   #footer {
     .marketplace {
       .email {
@@ -644,6 +617,10 @@
           button {
             display: none;
           }
+        }
+        .btn-fd,
+        .email {
+          display: block;
         }
         .btn-fd {
           display: block;
